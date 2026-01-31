@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nilesh | The Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.8.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.8.0/firebase-analytics.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.8.0/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.8.0/firebase-auth-compat.js"></script>
+</head>
+
+<body>
+
+      
+      <canvas id="bg-canvas"></canvas>
+
+      
+      <div class="particles-container"></div>
+
+      
+      <div class="landing-page" id="landing">
+          <div class="landing-overlay"></div>
+
+          <div class="landing-content">
+              <div class="landing-text">
+                  <h1 class="landing-title">
+                      <span class="text-gradient">DEVELOPER</span>
+                      <span class="text-gradient">NILESH</span>
+                  </h1>
+                  <p class="landing-subtitle">Building the digital future with code</p>
+
+                  <div class="landing-stats">
+                      <div class="stat">
+                          <span class="stat-number" data-count="50">0</span>
+                          <span class="stat-label">Projects</span>
+                      </div>
+                      <div class="stat">
+                          <span class="stat-number" data-count="3">0</span>
+                          <span class="stat-label">Years Exp</span>
+                      </div>
+                      <div class="stat">
+                          <span class="stat-number" data-count="100">0</span>
+                          <span class="stat-label">% Passion</span>
+                      </div>
+                 </div>
+              </div>
+
+              <div class="landing-action">
+                  <button class="enter-portfolio-btn" id="enter-portfolio">
+                      <span>ENTER PORTFOLIO</span>
+                      <div class="btn-sparkle"></div>
+                  </button>
+
+                  <div class="landing-scroll-hint">
+                      <span>Scroll to explore</span>
+                      <div class="scroll-arrow">
+                          <i class="fas fa-chevron-down"></i>
+                      </div>
+                  </div>
+              </div>
+          </div>
+
+          <div class="landing-footer">
+              <div class="landing-footer-text">
+                  <span>NILESH</span>
+                  <span class="separator">|</span>
+                  <span>FULL STACK DEVELOPER</span>
+                  <span class="separator">|</span>
+                  <span>Data Analyst</span>
+              </div>
+          </div>
+      </div>
+
+      
+      <div class="portfolio-container" id="portfolio">
+          
+          <nav class="navbar">
+              <div class="nav-container">
+                  <a href="#home" class="nav-logo">
+                      <span class="logo-sub">&lt;Nilesh/&gt;</span>
+                  </a>
+
+                  <div class="nav-links" id="navLinks">
+                      <a href="#home" class="nav-link"><span class="link-num"></span> Home</a>
+                      <a href="#about" class="nav-link"><span class="link-num"></span> About</a>
+                      <a href="#skills" class="nav-link"><span class="link-num"></span> Skills</a>
+                      <a href="#projects" class="nav-link"><span class="link-num"></span> Projects</a>
+                      <a href="#contact" class="nav-link"><span class="link-num"></span> Contact</a>
+                  </div>
+
+                  <div class="nav-actions">
+                      <a href="Nilesh_Resume.pdf" class="nav-resume-btn" id="resumeBtn">
+                          <i class="fas fa-file-alt"></i>
+                          <span>Resume</span>
+                      </a>
+                      <button class="nav-toggle" id="navToggle">
+                          <div class="toggle-line"></div>
+                          <div class="toggle-line"></div>
+                          <div class="toggle-line"></div>
+                      </button>
+                  </div>
+              </div>
+          </nav>
+
+         
+          <main class="main-content">
+              
+              <section class="hero" id="home">
+                <div class="hero-grid">
+                    <div class="hero-left">
+                        <div class="hero-badge">
+                            <span class="badge-text">AVAILABLE FOR WORK</span>
+                            <div class="badge-pulse"></div>
+                        </div>
+
+                        <h1 class="hero-title">
+                            Hi, I'm <span class="highlight">Nilesh</span>
+                            <div class="title-line">
+                                <span class="line-text">Full Stack Developer</span>
+                                <div class="line-animation"></div>
+                            </div>
+                        </h1>
+                        <p class="hero-description">
+                            I craft <span class="text-underline">immersive digital experiences</span> that blend cutting-edge
+                            technology
+                            with intuitive design. Specializing in modern web and mobile development,
+                            I turn complex problems into elegant solutions.
+                        </p>
+
+                        <div class="hero-actions">
+                            <a href="#projects" class="btn-primary">
+                                <span>View Projects</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="#contact" class="btn-secondary">
+                                <span>Contact Me</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </a>
+                        </div>
+                        <div class="hero-social">
+                            <a href="https://github.com/nilesh0509" target="_blank" class="social-link"><i
+                                class="fab fa-github"></i></a>
+                            <a href="www.linkedin.com/in/nilesh12105" target="_blank" class="social-link"><i
+                                class="fab fa-linkedin"></i></a>
+                            <!-- <a href="https://x.com/Nilesh12105" target="_blank" class="social-link"><i class="fab fa-twitter"></i></a> -->
+                            <!-- <a href="#" class="social-link"><i class="fab fa-codepen"></i></a> -->
+                        </div>
+                    </div>
+
+<div class="hero-right">
+                        <div class="hero-visual">
+                            <div class="visual-container">
+                                <div class="code-window">
+                                    <div class="window-header">
+                                        <div class="window-dots">
+                                            <span class="dot red"></span>
+                                            <span class="dot yellow"></span>
+                                            <span class="dot green"></span>
+                                        </div>
+                                        <div class="window-title">portfolio.js</div>
+                                    </div>
+                                    <div class="window-content">
+                                        <pre><code class="language-javascript">
+<span class="code-keyword">const</span> <span class="code-variable">developer</span> = {
+  <span class="code-property">name</span>: <span class="code-string">"Nilesh"</span>,
+  <span class="code-property">role</span>: <span class="code-string">"Full Stack Developer"</span>,
+  <span class="code-property">skills</span>: [
+    <span class="code-string">"React"</span>, <span class="code-string">"Node.js"</span>, 
+    <span class="code-string">"MongoDB"</span>, <span class="code-string">"Firebase"</span>,
+    <span class="code-string">"AI Integration"</span>
+  ],
+  <span class="code-property">build</span>() {
+    <span class="code-keyword">return</span> <span class="code-string">"Future-ready applications"</span>;
+  }
+};
+
+<span class="code-comment">// Let's build something amazing</span>
+<span class="code-function">developer</span>.<span class="code-function">build</span>();
+                    </code></pre>
+                                    </div>
+                                </div>
+
+                                <div class="floating-shapes">
+                                    <div class="shape shape-1"></div>
+                                    <div class="shape shape-2"></div>
+                                    <div class="shape shape-3"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-scroll">
+                    <div class="scroll-text">Explore more</div>
+                    <div class="scroll-line"></div>
+                </div>
+              </section>
+
+              
+              <section class="about" id="about">
+                  <div class="section-header">
+                      <div class="section-label">
+                          <span class="label-num"></span>
+                          <span class="label-text">About Me</span>
+                      </div>
+                      <h2 class="section-title">The Developer <span class="title-accent">Behind the Code</span></h2>
+                  </div>
+
+                  <div class="about-grid">
+                      <div class="about-image">
+                          <div class="image-container">
+                              <div class="image-frame"><img src="photo.png" alt="" class="about-img"></div>
+                              <div class="image-overlay"></div>
+                              <div class="image-badge">
+                                  <i class="fas fa-code"></i>
+                                  <span>Developer</span>
+                              </div>
+                          </div>
+                      </div>
+
+                      <div class="about-content">
+                          <h3 class="about-subtitle">Crafting Digital Experiences Since 2023</h3>
+
+                          <div class="about-text">
+                              <p>
+                                  I'm a passionate full-stack developer with a focus on creating
+                                  <strong>interactive, high-performance web applications</strong>. My journey
+                                  started with simple HTML/CSS and has evolved into building complex
+                                  systems with modern technologies.
+                              </p>
+
+                              <p>
+                                  I believe in <strong>clean code, user-centric design</strong>, and
+                                  <strong>continuous learning</strong>. When I'm not coding, you can find me
+                                  exploring new tech, contributing to open-source projects, or
+                                  experimenting with AI tools.
+                              </p>
+                          </div>
+
+                          <!-- <div class="about-stats">
+                              <div class="stat-item">
+                                  <div class="stat-value">50+</div>
+                                  <div class="stat-label">Projects Completed</div>
+                              </div>
+                              <div class="stat-item">
+                                  <div class="stat-value">15+</div>
+                                  <div class="stat-label">Happy Clients</div>
+                              </div>
+                              <div class="stat-item">
+                                  <div class="stat-value">3+</div>
+                                  <div class="stat-label">Years Experience</div>
+                              </div>
+                          </div> -->
+
+                          <a href="#contact" class="btn-outline">
+                              <span>Let's Connect</span>
+                              <i class="fas fa-external-link-alt"></i>
+                          </a>
+                      </div>
+                  </div>
+              </section>
+
+              
+              <section class="skills-section" id="skills">
+                  <div class="section-header">
+                      <div class="section-label">
+                          <span class="label-num"></span>
+                          <span class="label-text">Skills</span>
+                      </div>
+                      <h2 class="section-title">Technical <span class="title-accent">Arsenal</span></h2>
+                  </div>
+
+                  <div class="skills-grid">
+                      <div class="skill-card">
+                          <div class="skill-icon">
+                              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                              alt="JavaScript">
+                          </div>
+                          <h3>JavaScript</h3>
+                          <p>ES6+, Modern Patterns, Async Programming</p>
+                          <div class="skill-level">
+                              <div class="level-bar" data-level="90"></div>
+                          </div>
+                          <div class="skill-tags">
+                              <span>ES6+</span>
+                              <span>Async/Await</span>
+                              <span>OOP</span>
+                          </div>
+                      </div>
+
+                      <div class="skill-card">
+                          <div class="skill-icon">
+                              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+                          </div>
+                          <h3>React</h3>
+                          <p>Hooks, Context, Redux, Next.js</p>
+                          <div class="skill-level">
+                              <div class="level-bar" data-level="85"></div>
+                          </div>
+                          <div class="skill-tags">
+                              <span>Hooks</span>
+                              <span>Next.js</span>
+                              <span>Redux</span>
+                          </div>
+                      </div>
+
+                      <div class="skill-card">
+                          <div class="skill-icon">
+                              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
+                          </div>
+                          <h3>Node.js</h3>
+                          <p>Express, REST APIs, Authentication</p>
+                          <div class="skill-level">
+                              <div class="level-bar" data-level="80"></div>
+                          </div>
+                          <div class="skill-tags">
+                              <span>Express</span>
+                              <span>REST API</span>
+                              <span>JWT</span>
+                          </div>
+                      </div>
+
+                      <div class="skill-card">
+                          <div class="skill-icon">
+                              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB">
+                          </div>
+                          <h3>MongoDB</h3>
+                          <p>NoSQL, Aggregation, Data Modeling</p>
+                          <div class="skill-level">
+                              <div class="level-bar" data-level="75"></div>
+                          </div>
+                          <div class="skill-tags">
+                              <span>NoSQL</span>
+                              <span>Mongoose</span>
+                              <span>Indexing</span>
+                          </div>
+                      </div>
+
+                      <div class="skill-card">
+                          <div class="skill-icon">
+                              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase">
+                          </div>
+                          <h3>Firebase</h3>
+                          <p>Authentication, Firestore, Cloud Functions</p>
+                          <div class="skill-level">
+                              <div class="level-bar" data-level="70"></div>
+                          </div>
+                          <div class="skill-tags">
+                              <span>Auth</span>
+                              <span>Firestore</span>
+                              <span>Hosting</span>
+                          </div>
+                      </div>
+
+                      <div class="skill-card">
+                          <div class="skill-icon">
+                              <i class="fas fa-robot"></i>
+                          </div>
+                          <h3>AI Integration</h3>
+                          <p>OpenAI, TensorFlow.js, Computer Vision</p>
+                          <div class="skill-level">
+                             <div class="level-bar" data-level="65"></div>
+                          </div>
+                          <div class="skill-tags">
+                              <span>OpenAI</span>
+                              <span>TensorFlow</span>
+                              <span>ML</span>
+                          </div>
+                      </div>
+                  </div>
+              </section>
+
+              
+              <section class="projects-section" id="projects">
+                  <div class="section-header">
+                      <div class="section-label">
+                          <span class="label-num"></span>
+                          <span class="label-text">Projects</span>
+                      </div>
+                      <h2 class="section-title">Featured <span class="title-accent">Work</span></h2>
+                  </div>
+
+                  <div class="projects-grid">
+                      <div class="project-card">
+                          <div class="project-header">
+                              <div class="project-icon">🐾</div>
+                              <div class="project-links">
+                                  <a href="https://github.com/nilesh0509" class="project-link"><i class="fab fa-github"></i></a>
+                                  <a href="https://github.com/nilesh0509" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                              </div>
+                          </div>
+                          <h3>PawPal</h3>
+                          <p class="project-tech">React • Firebase • WebRTC</p>
+                          <p>Pet adoption platform with real-time chat, video calls between adopters and shelters, and AI-based pet matching.</p>
+                          <div class="project-tags">
+                              <span class="project-tag">Real-time</span>
+                              <span class="project-tag">Firebase</span>
+                              <span class="project-tag">Responsive</span>
+                          </div>
+                      </div>
+
+                      <div class="project-card">
+                          <div class="project-header">
+                              <div class="project-icon">📐</div>
+                              <div class="project-links">
+                                  <a href="https://github.com/nilesh0509" class="project-link"><i class="fab fa-github"></i></a>
+                                  <a href="https://github.com/nilesh0509" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                              </div>
+                          </div>
+                          <h3>Math Reels App</h3>
+                          <p class="project-tech">React Native • Node.js • MongoDB</p>
+                          <p>Short-form educational content platform with interactive math challenges, leaderboards, and personalized
+                            learning paths.</p>
+                          <div class="project-tags">
+                              <span class="project-tag">Mobile</span>
+                              <span class="project-tag">Educational</span>
+                              <span class="project-tag">Interactive</span>
+                          </div>
+                      </div>
+
+                      <div class="project-card">
+                          <div class="project-header">
+                              <div class="project-icon">🤖</div>
+                              <div class="project-links">
+                                <a href="https://github.com/nilesh0509" class="project-link"><i class="fab fa-github"></i></a>
+                                <a href="https://github.com/nilesh0509" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                              </div>
+                          </div>
+                          <h3>AI Image Tool</h3>
+                          <p class="project-tech">Next.js • OpenAI • Cloudinary</p>
+                          <p>Prompt-based AI image generation with editing capabilities, style transfer, and community sharing
+                            features.
+                          </p>
+                          <div class="project-tags">
+                              <span class="project-tag">AI</span>
+                              <span class="project-tag">Next.js</span>
+                              <span class="project-tag">Cloud</span>
+                          </div>
+                      </div>
+                  </div>
+              </section>
+
+              
+              <section class="contact-section" id="contact">
+                  <div class="section-header">
+                      <div class="section-label">
+                          <span class="label-num"></span>
+                          <span class="label-text">Contact</span>
+                      </div>
+                      <h2 class="section-title">Let's <span class="title-accent">Connect</span></h2>
+                  </div>
+
+                  <div class="contact-container">
+                      <div class="contact-info">
+                          <div class="contact-card">
+                              <div class="contact-icon">
+                                  <i class="fas fa-envelope"></i>
+                              </div>
+                              <h3>Email</h3>
+                              <p><a href="mailto:nilesh12105@gmail.com" target="_blank">nilesh12105@gmail.com</a></p>
+                          </div>
+
+                          <div class="contact-card">
+                              <div class="contact-icon">
+                                  <i class="fab fa-github"></i>
+                              </div>
+                              <h3>GitHub</h3>
+                              <p><a href="https://github.com/nilesh0509" target="_blank">github.com/nilesh0509</a></p>
+                          </div>
+
+                          <div class="contact-card">
+                              <div class="contact-icon">
+                                  <i class="fab fa-linkedin"></i>
+                              </div>
+                              <h3>LinkedIn</h3>
+                              <p><a href="http://linkedin.com/in/nilesh12105" target="_blank">linkedin.com/in/nilesh12105</a></p>
+                          </div>
+                      </div>
+
+                      <div class="contact-form">
+                        <h3>Send a Message</h3>
+                        <form id="firebaseContactForm">
+                            <div class="form-group">
+                                <input type="text" id="contactName" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="contactEmail" name="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="contactSubject" name="subject" placeholder="What is this about?" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="contactMessage" name="message" placeholder="Your Message" rows="5" required></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="captcha-container">
+                                    <label>Human Verification</label>
+                                    <div class="captcha-question">
+                                        <span id="captchaQuestion">What is 5 + 3?</span>
+                                            <div class="captcha-input">
+                                                <input type="number" id="captchaAnswer" placeholder="Your answer" required>
+                                                <button type="button" class="refresh-captcha" id="refreshCaptcha" title="Generate new question">
+                                                    <i class="fas fa-redo"></i>
+                                                </button>
+                                            </div>
+                                    </div>
+                                    <div class="captcha-hint">
+                                        <i class="fas fa-lightbulb"></i>
+                                        <span>Solve the math problem to prove you're human</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn-primary" id="contactSubmitBtn">
+                                <i class="fas fa-paper-plane"></i>
+                                <span>Send Message</span>
+                            </button>
+                        </form>
+                        <div id="contactStatus" class="status-message"></div>
+                        <div class="message-counter">
+                            <i class="fas fa-comment-alt"></i>
+                            <span>Messages sent: <span id="messageCount">0</span></span>
+                        </div>
+                      </div>
+                  </div>
+              </section>
+          </main>
+
+          <footer class="portfolio-footer">
+              <div class="footer-content">
+                  <div class="footer-logo">
+                     &lt;Nilesh/&gt;
+                  </div>
+                  <p class="footer-text">© 2026 | Crafted with passion by Nilesh</p>
+                  <div class="footer-social">
+                      <a href="http://github.com/nilesh0509"><i class="fab fa-github"></i></a>
+                      <a href="http://linkedin.com/in/nilesh12105"><i class="fab fa-linkedin"></i></a>
+                      <a href="mailto:nilesh12105@gmail.com"><i class="fas fa-envelope"></i></a>
+                      <!-- <a href="#"><i class="fab fa-twitter"></i></a> -->
+                  </div>
+              </div>
+          </footer>
+      </div>
+
+      
+      <button class="back-to-top" id="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+      </button>
+
+      <script src="script.js"></script>
+  </body>
+
+</html>
